@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casuzza Iblea, agriturismo tipico ragusano tra natura, tradizione e sapori siciliani.">
+    <title>Casuzza Iblea | Agriturismo tipico ragusano</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg fixed-top g-nav">
+            <div class="container-fluid nav-container">
+
+                <a class="navbar-brand p-0 me-3" href="#home" aria-label="Vai alla home">
+                    <img src="img/logo-casuzza.png" alt="Logo Casuzza Iblea" class="logo-navbar">
+                </a>
+
+                <div class="d-flex align-items-center gap-2 ms-auto nav-actions d-lg-none">
+                    <a class="g-but nav-prenota-mobile" href="#contatti">Prenota ora</a>
+
+                    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg" aria-label="Apri menu di navigazione">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                    <div class="offcanvas offcanvas-end offcanvas-custom" tabindex="-1" id="navbarOffcanvasLg" aria-labelledby="navbarOffcanvasLgLabel">
+                        <div class="offcanvas-header d-lg-none">
+                            <h2 class="offcanvas-title fs-5" id="navbarOffcanvasLgLabel">Casuzza Iblea</h2>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Chiudi"></button>
+                        </div>
+
+                        <div class="offcanvas-body">
+                            <ul class="navbar-nav w-100 align-items-lg-center nav-list nav-bg">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#home">Home</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#menu">Menu</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#chi-siamo">Chi siamo</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contatti">Contatti</a>
+                                </li>
+
+                                <li class="nav-item ms-lg-auto d-none d-lg-block">
+                                    <a class="g-but nav-prenota-desktop" href="#contatti">Prenota ora</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section" id="home">
+            <div id="heroCarousel" class="carousel slide hero-carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/hero-casuzza.png" class="d-block w-100 hero-img" alt="Vista dell'agriturismo Casuzza Iblea al tramonto">
+                        <div class="hero-overlay"></div>
+
+                        <div class="carousel-caption hero-caption">
+                            <h1>Agriturismo tipico Ragusano</h1>
+                            <p>Dove ti gusti la natura e la sicilianità.</p>
+
+                            <div class="hero-buttons">
+                                <a class="btn hero-btn hero-btn-secondary" href="#menu">Scopri il menu</a>
+                                <a class="btn hero-btn hero-btn-primary" href="#contatti">Prenota un tavolo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="chi-siamo-section bg-color py-4">
+            <h3 class="fs-6 text-center pt-4 sub-color">SCOPRI CHI SIAMO</h3>
+            <h2 class="fs-1 text-center title-color">Benvenuti da Casuzza Iblea</h2>
+            <div class="row py-5 align-items-center">
+            <div class="col-lg-6 p-0">
+                <img src="img/about-us.png" alt="Chi siamo img" class="w-100 chi-siamo-img">
+            
+            </div>
+
+            <div class="col-lg-6 ps-4 mobile-chi-siamo bg-color">
+                <h2 class="fw-bold fs-4 text-center title-color">LA NOSTRA STORIA</h2>
+                <div class="container p-3">
+                    <p class="fw-semibold mobile-text">Siamo una famiglia siciliana che da tre generazioni coltiva la terra degli Iblei e accoglie i propri ospiti come si fa in casa.</p>
+                    <p class="mobile-text">La Casuzza Iblea nasce dal desiderio di condividere ciò che la nostra terra regala: prodotti genuini, ricette tramandate dalla nonna e il silenzio prezioso della campagna ragusana. Ogni piatto racconta una storia, ogni sapore è quello di sempre.</p>
+                    <div class="d-flex justify-content-center">
+                        <a href="#contatti" class="g-but mt-4 prenota-cta ">Prenota un tavolo</a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+        </section>
+
+        <section id="menu" class="py-4">
+            <h3 class="fs-6 text-center pt-4 sub-color">I NOSTRI PIATTI</h3>
+            <h2 class="fs-1 text-center title-color">Un menù tipico Siciliano</h2>
+
+            <div class="container">
+                <div class="row menu-row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card menu-card">
+                            <img src="img/antipasto.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <div class="card-body">
+                                <h5 class="card-title text-center title-color">Antipasto della casa</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card menu-card">
+                            <img src="img/ravioli.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <div class="card-body">
+                                <h5 class="card-title text-center title-color">Ravioli di ricotta</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card menu-card">
+                            <img src="img/mix-arrosto.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <div class="card-body">
+                                <h5 class="card-title text-center title-color">Carne arrosto</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card menu-card">
+                            <img src="img/cannoli.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <div class="card-body">
+                                <h5 class="card-title text-center title-color">Cannoli siciliani</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="card menu-card">
+                            <img src="img/bevande.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <div class="card-body">
+                                <h5 class="card-title text-center title-color">Acqua e Vino locale</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contatti" class="contatti-section py-5">
+            <div class="container">
+                <h3 class="fs-6 text-center sub-color">VIENI A TROVARCI</h3>
+                <h2 class="fs-1 text-center title-color mb-5">Prenota il tuo tavolo</h2>
+
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <div class="contatti-info">
+                            <h5 class="contatti-info-title">Dove siamo</h5>
+                            <p>Contrada San Nicolò snc - 97100 - Ragusa</p>
+
+                            <h5 class="contatti-info-title mt-4">Orari</h5>
+                            <p>Martedì – Venerdì: 12:30 – 15:00 / 19:30 – 22:30<br>
+                            Sabato e Domenica: 12:00 – 23:00<br>
+                            Lunedì: chiuso</p>
+
+                            <h5 class="contatti-info-title mt-4">Contatti</h5>
+                            <p>Tel: <a href="tel:+390932832934">+39 0932 832934</a><br>
+                            Email: <a href="mailto:info@casuzzaiblea.it">info@casuzzaiblea.it</a></p>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <form class="contatti-form">
+                            <div class="row g-3">
+                                <div class="col-sm-6">
+                                    <label class="form-label">Nome</label>
+                                    <input type="text" class="form-control" placeholder="Il tuo nome">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="La tua email">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label">Data</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label class="form-label">Numero di persone</label>
+                                    <input type="number" class="form-control" placeholder="Es. 4" min="1" max="20">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Messaggio (opzionale)</label>
+                                    <textarea class="form-control" rows="4" placeholder="Allergie, richieste particolari..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="g-but prenota-cta w-100">Invia prenotazione</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <img src="img/logo-casuzza.png" alt="Logo Casuzza Iblea" class="footer-logo">
+                    <!-- <p class="footer-text">Agriturismo tipico ragusano tra natura, tradizione e sapori siciliani.</p> -->
+                </div>
+
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Link rapidi</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#chi-siamo">Chi siamo</a></li>
+                        <li><a href="#contatti">Contatti</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h5 class="footer-title">Dove siamo</h5>
+                    <p class="footer-text">Contrada San Nicolò snc - 97100 - Ragusa</p>
+                    <p class="footer-text">Tel: +39 0932 832934</p>
+                    <p class="footer-text">info@casuzzaiblea.it</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+            <p class="footer-copyright">© 2026 Casuzza Iblea. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
