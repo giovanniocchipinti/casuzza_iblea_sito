@@ -77,7 +77,7 @@ body {
 
 .offcanvas-body{
     overflow-y: unset !important;
-    background-color: #ede2d100 !important;
+    background-color: #ede2d1 !important;
 }
 
 .offcanvas-header{
@@ -417,6 +417,7 @@ body {
 .footer-logo {
     width: 200px;
     height: auto;
+    
 }
 
 .footer{
