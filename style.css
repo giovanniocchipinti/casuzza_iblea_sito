@@ -205,10 +205,9 @@ body {
 }
 
 .hero-btn-primary {
-    background-color: var(--btn-green);
+    background-color: #6f8352;
     color: #fff !important;
     border: 1px solid rgba(255, 255, 255, 0.55) !important;
-    background-color: #6f8352 !important;
 }
 
 .hero-btn-primary:hover,
@@ -219,10 +218,9 @@ body {
 }
 
 .hero-btn-secondary {
-    background-color: var(--btn-light);
+    background-color: #ede2d1;
     color: var(--text-dark) !important;
     border: 1px solid rgba(255, 255, 255, 0.6) !important;
-    background-color: #ede2d1 !important;
 }
 
 .hero-btn-secondary:hover,
@@ -364,21 +362,20 @@ body {
         object-fit: cover;
     }
 
-    .mobile-chi-siamo{
-        padding-top: 1.5rem;
-    }
-
-    .mobile-text{
-        padding-left: 1rem;
-        padding-right: 1rem;
-    }
-}
-
-@media (max-width: 991.98px) {
     .mobile-chi-siamo {
+        padding-top: 1.5rem;
         border-radius: 16px 16px 0 0;
         margin-top: -20px;
         background-color: #fff;
+    }
+
+    .mobile-text {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .footer .col-lg-4 {
+        margin-bottom: 1.5rem;
     }
 }
 
@@ -408,8 +405,18 @@ body {
     object-fit: cover;
 }
 
-.menu-row{
+.menu-row {
     padding: 2rem;
+}
+
+@media (max-width: 991.98px) {
+    .menu-row {
+        padding: 1rem 0.5rem;
+    }
+
+    .menu-card-img {
+        height: 18rem;
+    }
 }
 
 /* FOOTER */
@@ -453,8 +460,6 @@ body {
     color: rgba(255, 255, 255, 0.45);
     
 }
-
-/* CONTATTI */
 
 /* CONTATTI */
 .contatti-section {
