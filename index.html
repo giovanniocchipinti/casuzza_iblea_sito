@@ -34,7 +34,7 @@
                         </div>
 
                         <div class="offcanvas-body">
-                            <ul class="navbar-nav w-100 align-items-lg-center nav-list nav-bg">
+                            <ul class="navbar-nav w-100 align-items-lg-center nav-list">
                                 <li class="nav-item">
                                     <a class="nav-link" href="#home">Home</a>
                                 </li>
@@ -59,7 +59,6 @@
                     </div>
                 </div>
 
-            </div>
         </nav>
     </header>
 
@@ -85,7 +84,7 @@
             </div>
         </section>
 
-        <section class="chi-siamo-section bg-color py-4">
+        <section id="chi-siamo" class="chi-siamo-section bg-color py-4">
             <h3 class="fs-6 text-center pt-4 sub-color">SCOPRI CHI SIAMO</h3>
             <h2 class="fs-1 text-center title-color">Benvenuti da Casuzza Iblea</h2>
             <div class="row py-5 align-items-center">
@@ -126,7 +125,7 @@
 
                     <div class="col-lg-4 col-md-6 mb-4">
                         <div class="card menu-card">
-                            <img src="img/ravioli.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <img src="img/ravioli.png" class="card-img-top menu-card-img" alt="Ravioli di ricotta">
                             <div class="card-body">
                                 <h5 class="card-title text-center title-color">Ravioli di ricotta</h5>
                             </div>
@@ -135,7 +134,7 @@
 
                     <div class="col-lg-4 col-md-6 mb-4">
                         <div class="card menu-card">
-                            <img src="img/mix-arrosto.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <img src="img/mix-arrosto.png" class="card-img-top menu-card-img" alt="Carne arrosto">
                             <div class="card-body">
                                 <h5 class="card-title text-center title-color">Carne arrosto</h5>
                             </div>
@@ -144,7 +143,7 @@
 
                     <div class="col-lg-4 col-md-6 mb-4">
                         <div class="card menu-card">
-                            <img src="img/cannoli.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <img src="img/cannoli.png" class="card-img-top menu-card-img" alt="Cannoli siciliani">
                             <div class="card-body">
                                 <h5 class="card-title text-center title-color">Cannoli siciliani</h5>
                             </div>
@@ -153,7 +152,7 @@
 
                     <div class="col-lg-4 col-md-6 mb-4">
                         <div class="card menu-card">
-                            <img src="img/bevande.png" class="card-img-top menu-card-img" alt="Antipasto">
+                            <img src="img/bevande.png" class="card-img-top menu-card-img" alt="Acqua e vino locale">
                             <div class="card-body">
                                 <h5 class="card-title text-center title-color">Acqua e Vino locale</h5>
                             </div>
@@ -189,24 +188,24 @@
                         <form class="contatti-form">
                             <div class="row g-3">
                                 <div class="col-sm-6">
-                                    <label class="form-label">Nome</label>
-                                    <input type="text" class="form-control" placeholder="Il tuo nome">
+                                    <label for="nome" class="form-label">Nome</label>
+                                    <input type="text" id="nome" class="form-control" placeholder="Il tuo nome">
                                 </div>
                                 <div class="col-sm-6">
-                                    <label class="form-label">Email</label>
-                                    <input type="email" class="form-control" placeholder="La tua email">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" class="form-control" placeholder="La tua email">
                                 </div>
                                 <div class="col-sm-6">
-                                    <label class="form-label">Data</label>
-                                    <input type="date" class="form-control">
+                                    <label for="data" class="form-label">Data</label>
+                                    <input type="date" id="data" class="form-control">
                                 </div>
                                 <div class="col-sm-6">
-                                    <label class="form-label">Numero di persone</label>
-                                    <input type="number" class="form-control" placeholder="Es. 4" min="1" max="20">
+                                    <label for="persone" class="form-label">Numero di persone</label>
+                                    <input type="number" id="persone" class="form-control" placeholder="Es. 4" min="1" max="20">
                                 </div>
                                 <div class="col-12">
-                                    <label class="form-label">Messaggio (opzionale)</label>
-                                    <textarea class="form-control" rows="4" placeholder="Allergie, richieste particolari..."></textarea>
+                                    <label for="messaggio" class="form-label">Messaggio (opzionale)</label>
+                                    <textarea id="messaggio" class="form-control" rows="4" placeholder="Allergie, richieste particolari..."></textarea>
                                 </div>
                                 <div class="col-12">
                                     <button type="submit" class="g-but prenota-cta w-100">Invia prenotazione</button>
